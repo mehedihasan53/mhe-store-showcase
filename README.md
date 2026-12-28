@@ -1,10 +1,16 @@
-<p align="center"><img src="./cover.svg" width="570" alt="MHE Store · Commerce"/></p>
+# MHE Store | Bilingual e-commerce platform
 
-# MHE Store
-
-[Project case study](https://mehedi-hasan-emon.vercel.app/projects/mhe-store) · [Mehedi Hasan Emon](https://github.com/mehedihasan53) · [Portfolio](https://mehedi-hasan-emon.vercel.app/)
+[Mehedi Hasan Emon](https://github.com/mehedihasan53) · [Portfolio](https://mehedi-hasan-emon.vercel.app/) · [Case study](https://mehedi-hasan-emon.vercel.app/projects/mhe-store)
 
 I built MHE Store around two customer choices. Shoppers can browse in Bangla or English and place an order without first creating an account.
+
+![MHE Store — storefront in English with a featured product and category filters](https://raw.githubusercontent.com/mehedihasan53/portfolio_mehedi/4e9e7d5b0190d64f1a210e15dc622262a6eb29d5/public/images/projects/mhe-store-ui.jpg)
+
+## Engineering notes
+
+The Next.js storefront uses React for the shopping interface and Prisma with PostgreSQL for storage. The catalog, cart and order history serve different stages of one purchase. The checkout supports a guest path so a customer can order without registering.
+
+**Review the flow** · Switch languages, add a product, check the quantity and total, then inspect the delivery form. The preview above uses the English storefront.
 
 ## Shopping flow
 
